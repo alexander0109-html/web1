@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Horario con dos descansos</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 85%;
+            margin: auto;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+        .vertical-text {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            font-weight: bold;
+            color: red;
+        }
+        .no-border {
+            border: none;
+        }
+        th {
+            background-color: #f0f0f0;
+        }
+    </style>
+</head>
+<body>
+
+<h1 align="center">
+    <font color="green"><b>HORARIO DE CLASES</b></font>
+</h1>
+
+<table>
+<tr>
+    <th>DIA</th>
+    <th>PRIMERA<br><font color="green" size="-1">06:10 – 07:00 AM</font></th>
+    <th>SEGUNDA<br><font color="green" size="-1">07:00 – 07:50 AM</font></th>
+    <th rowspan="6" class="no-border"><div class="vertical-text">DESCANSO</div></th>
+    <th>TERCERA<br><font color="green" size="-1">07:50 – 08:40 AM</font></th>
+    <th>CUARTA<br><font color="green" size="-1">09:10 – 10:00 AM</font></th>
+    <th rowspan="6" class="no-border"><div class="vertical-text">DESCANSO</div></th>
+    <th>QUINTA<br><font color="green" size="-1">10:00 – 10:50 AM</font></th>
+    <th>SEXTA<br><font color="green" size="-1">10:50 – 11:40 AM</font></th>
+</tr>
+
+<tr align="center">
+    <td>LUNES</td>
+    <td colspan="2"><b>FÍSICA</b></td>
+    <td colspan="2"><b>INGLÉS</b></td>
+    <td colspan="2"><b>ESPAÑOL</b></td>
+</tr>
+
+<tr align="center">
+    <td>MARTES</td>
+    <td colspan="2"><b>FILOSOFÍA</b></td>
+    <td colspan="2"><b>INGLÉS</b></td>
+    <td colspan="2"><b>ED. FÍSICA</b></td>
+</tr>
+
+<tr align="center">
+    <td>MIÉRCOLES</td>
+    <td colspan="2"><b>TRIGONOMETRÍA</b></td>
+    <td colspan="2"><b>FÍSICA</b></td>
+    <td><b>ÉTICA Y RELIGIÓN</b></td>
+    <td><b>ARTES</b></td>
+</tr>
+
+<tr align="center">
+    <td>JUEVES</td>
+    <td colspan="2"><b>TRIGONOMETRÍA</b></td>
+    <td colspan="2"><b>ESPAÑOL</b></td>
+    <td colspan="2"><b>QUÍMICA</b></td>
+</tr>
+
+<tr align="center">
+    <td>VIERNES</td>
+    <td colspan="2"><b>QUÍMICA</b></td>
+    <td colspan="2"><b>INFORMÁTICA</b></td>
+    <td><b>ECONOMÍA</b></td>
+    <td><b>CIENCIA POLÍTICA</b></td>
+</tr>
+
+</table>
+
+</body>
+</html>
